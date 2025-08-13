@@ -1,25 +1,22 @@
-// Lesson 5 challenge 1 "Click Event Kitty"
+// Lesson 5 Challenge 2 "Event Handling with If & Else Statements"
 
 var button = document.querySelector(".show-cat");
 var cat = document.querySelector(".cat");
 
-// Add a Click Event
-/*
-Add an event listener and event handler for button to listen for a click event.
-**
-In the function body, use the cat variable and the classList property to add the “show” class.
-Click the button again to see the surprise! 
-If your surprise isn’t appearing, reload and try the button again.
-*/
-
 button.addEventListener("click", function () {
-    // Clear surprise   
+// Add conditional statements
+// Change the button Text
     if (cat.classList.contains("show")) {
-        cat.classList.remove("show");
-        button.innerText = "Surprise me";
-    } else {
-        // Show surprise
+        // Remove & add classes again
+        cat.classList.remove ("show");
+        cat.classList.add("disappear");
+        button.innerText = "Wait, come back!";
+        }
+    else {
+        cat.classList.remove("disappear");
         cat.classList.add("show");
-        button.innerText = "SURPRISE!!!";
+        button.innerText = "Scat, cat!";
     }
+    console.log("button.innerText");
 });
+
